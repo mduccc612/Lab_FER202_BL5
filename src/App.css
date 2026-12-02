@@ -1,0 +1,47 @@
+
+.student-card {
+    background: transparent;
+    padding: 25px;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+
+.profile-header {
+    display: flex;
+    flex-direction: column;
+    
+    gap: 10px;
+    padding-bottom: 20px;
+    border-bottom: none;
+}
+
+
+.avatar {
+    width: 130px;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin-bottom: 5px;
+}
+
+
+.profile-title h2 {
+    margin: 5px 0;
+}
+.profile-title h3 {
+    margin: 5px 0;
+    color: gray;
+}
+.profile-title p {
+    margin: 5px 0;
+}
+.friends-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+
